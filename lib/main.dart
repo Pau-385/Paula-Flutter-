@@ -20,7 +20,7 @@ class Home1 extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("My app kate"),
+        title: Text("My app paula -"),
         centerTitle: true,
         backgroundColor: const Color.fromARGB(255, 241, 150, 180),
         actions: [Icon(Icons.percent)],
@@ -32,7 +32,7 @@ class Home1 extends StatelessWidget {
             Container(
               width: double.infinity,
               height: 220,
-              color: const Color.fromARGB(255, 229, 72, 124),
+              color: const Color.fromARGB(255, 87, 12, 192),
               //agregar borders redondeados en la parteinferior
             ),
           ],
